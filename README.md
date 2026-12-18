@@ -23,4 +23,3 @@ I love mixing tech with creativity—whether that's learning to code, building 3
 * I can solve a Rubik's Cube
 * Big fan of anime and dark, melee-focused action games
 * Learning Japanese with the goal of working in Japan as a software engineer
-*
