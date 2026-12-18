@@ -1,7 +1,7 @@
 ## Hi there 👋
 
-<!--
-**Govind678/Govind678** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
+Govind678/Govind678** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 ### Hey there! 👋
 
 I'm **Govind Vijayan**, a first-year B.Tech Computer Science student based in Kerala, India.
